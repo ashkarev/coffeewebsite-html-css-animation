@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>COFFEE</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header >
+      <nav>
+        <ul>
+         <a href="#home"> <li>Home</li></a>
+          <a href="#about-section"><li>About</li></a>
+         <a href="#footer"><li>Footer</li></a> 
+         
+        </ul>
+      </nav>
+
+    </header>
+    <section id="home">
+      <div class="head-write">
+        <h1 class="animate__animated animate__zoomIn">FRESH COFFEE <br> EVRERY MORNING</h1>
+        <p>Brewed with love, Served with passion</p>
+         <button id="btn">ORDER NOW</button>
+      </div>
+      <div  class="head-image animate__animated animate__bounce "  >
+        <img id="first-image" src="./assets/coffe image.png" alt="" />
+      </div>
+      
+    </section>
+
+    <section id="about-section">
+      <h2>About</h2>
+      <div class="about" >
+        
+        <div class="about-content"  data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+          <i  class="fa-solid fa-mug-hot" ></i>
+          <h5 class="content-hd">Best Beans</h5>
+          <p class="content">Hand-picked beans from the finest farms.</p>
+        </div>
+        <div class="about-content"  data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+          <i class="fa-solid fa-globe"></i>
+          <h5 class="content-hd">Worldwide Delivery</h5>
+          <p class="content" >Enjoy our coffee anywhere in the world.</p>
+        </div>
+        <div class="about-content" data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+          <i class="fa-solid fa-dollar-sign"></i>
+          <h5 class="content-hd" >Affordable Prices</h5>
+         
+          <p class="content">Premium taste that fits your budget.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer">
+      <h2>
+        Your perfect cup is one click away.
+        <button id="btn2">Get Started</button>
+      </h2>
+    </footer>
+  </body>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+</html>

@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color:#FFF4E6;
+}
+html{
+    scroll-behavior: smooth;
+}
+#home{
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+   
+    
+}
+nav{
+   display: flex;
+   justify-content: end;
+   
+   
+   
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+ 
+}
+nav li{
+    list-style: none;
+    margin: 40px;
+}
+ li:hover{
+    color: #1c0d0a;
+    cursor: pointer;
+    text-decoration: underline;
+   
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+.head-write{
+    margin-top: 200px;
+}
+.head-write h1{
+    color: #4E342E;
+    font-size: 50px;
+}
+.head-write p{
+    margin-top: 20px;
+    font-size: larger;
+}
+#btn{
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 100px;
+}
+#btn:hover{
+    background-color: #4E342E;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+.head-image{
+    margin-top: 180px;
+    height: 300px;
+    width: 300px;
+}
+#first-image{
+    height: 100%;
+}
+#about-section{
+    height: 100vh;
+}
+.about-content{
+    height: 250px;
+    width: 250px;
+    border: 3px solid #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgb(63, 60, 60);
+}
+.about{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 200px;
+}
+#about-section h2{
+    text-align: center;
+    margin-top: 50px;
+    color: #4E342E;
+    font-size: 50px;
+}
+.content{
+    margin-top: 80px;
+    margin-left: 10px;
+}
+.content-hd{
+   position: relative;
+   text-align: center;
+   top: 70px;
+   font-size: 20px;
+
+    /* margin-top: 90px;
+    text-align: center;
+     */
+}
+i{
+    position: relative;
+    top: 50px;
+    left: 110px;
+    font-size: 30px;
+}
+#footer h2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   
+}
+#btn2{
+    margin: 30px;
+    padding: 10px;
+    border-radius: 20px;
+}
+#btn2:hover{
+    background-color: #4E342E;
+    color: #FFFFFF;
+    cursor: pointer;
+
+}
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background-color:#241906;
+   
+}
+::-webkit-scrollbar-thumb{
+    background-color: #9f9a99;
+    border-radius: 10px;
+   
+}
